@@ -1,0 +1,6 @@
+{
+  "name": "E-Rapor SMK Kurikulum Merdeka",
+  "description": "Sistem Pengolahan Nilai dan Rapor Kurikulum Merdeka SMK yang cepat, responsif, dan siap untuk sekolah berskala besar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
